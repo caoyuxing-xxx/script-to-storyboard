@@ -1,5 +1,7 @@
 # Storyboard Scavenger｜可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 AI 视频分镜与提示词 Skill
 
+> 📌 **本仓库为 fork**：fork 自 [ouxxyy/storyboard-scavenger](https://github.com/ouxxyy/storyboard-scavenger)（原作者 欧八同学，MIT 协议）。本地 skill 名已改为 `script-to-storyboard`，并新增 `models/h3.md`（H3 连续时间轴分镜规范）。
+
 <p align="center">
   <a href="README_EN.md">🌐 English README</a> ·
   <a href="https://oubacareer.com/storyboard-prompts/">🎬 15 套可直接复制商业分镜 Prompt 库</a> ·
