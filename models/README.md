@@ -13,3 +13,9 @@
 | **即梦 Seedance (2.0)** | [seedance.md](seedance.md) | `@图片1` 多模态素材锚定、最多 12 个混合输入文件、音乐卡点与动作复刻 |
 | **Google Veo (2 / 3)** | [veo.md](veo.md) | 电影级镜头焦段术语、原生环境音效（Veo 3 Audio）描述与长镜头连续性 |
 | **OpenAI Sora** | [sora.md](sora.md) | 物理世界规律模拟、Storyboard 时间轴分段描述與空间一致性锚点 |
+
+## 通用制作规范（非模型专属）
+
+| 文件 | 用途 |
+| --- | --- |
+| [script-to-production-workflow.md](script-to-production-workflow.md) | **剧本→分镜+道具→成片 统一制作规范**：六步流程、五层分镜格式、道具提示词格式、交叉剪辑对照表、确认后批量制作的门槛 |

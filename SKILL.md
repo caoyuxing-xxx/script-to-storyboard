@@ -1,6 +1,6 @@
 ---
 name: script-to-storyboard
-description: 将任何想法转换成 AI 视频分镜提示词（H3 / Kling 可灵 / Seedance 即梦 / Sora / Veo 等）。当用户想要生成视频、制作短视频、创作分镜、把剧本转成分镜提示词、使用可灵/Kling、Seedance/即梦、Sora、Runway、H3 等 AI 视频工具时调用。
+description: 将任何想法转换成 AI 视频分镜提示词（H3 / Kling 可灵 / Seedance 即梦 / Sora / Veo 等）。当用户想要生成视频、制作短视频、创作分镜、把剧本转成分镜提示词、拆分双线/平行蒙太奇、生成道具/场景提示词、或按统一制作规范产出分镜文档时调用。
 disable-model-invocation: false
 ---
 
@@ -8,7 +8,7 @@ disable-model-invocation: false
 
 帮助用户将想法转化为专业的 AI 视频分镜提示词。**适用于 Kling（可灵）、Seedance（即梦）、Sora、Runway 等主流 AI 视频平台。**
 
-> 📚 **本 skill 附带参考文件**：`references/lens-techniques-38.md`（38种运镜技巧）、`references/seedance-prompt-patterns.md`（Seedance 2.0提示词模式）、`templates/storyboard-template.md`（⚠️旧版五层框架，仅参考7种场景类型，输出格式以本文档 Step 2 七要素为准）、`references/kling-storyboard-workflow.md`（Kling实战工作流）。
+> 📚 **本 skill 附带参考文件**：`references/lens-techniques-38.md`（38种运镜技巧）、`references/seedance-prompt-patterns.md`（Seedance 2.0提示词模式）、`templates/storyboard-template.md`（⚠️旧版五层框架，仅参考7种场景类型，输出格式以本文档 Step 2 七要素为准）、`references/kling-storyboard-workflow.md`（Kling实战工作流）、`models/script-to-production-workflow.md`（🆕**剧本→分镜+道具→成片 统一制作规范**：先产出全部提示词、统一 .md 格式、双线拆清、道具先行锁内容、确认后批量制作）。
 
 > ⚠️ **平台切换须知**：不同平台语法不同（Kling用自然中文，Seedance需`@素材`语法，写实人脸限制仅限Seedance）。**调用前确认用户目标平台**。
 
